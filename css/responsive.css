@@ -1,0 +1,23 @@
+/* Unified Mobile Media Queries (max-width: 800px) */
+@media (max-width: 800px) {
+    /* 1. Mobile Drawer Navigation */
+    .hamburger { display: block; }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+    .nav-menu { position: fixed; top: 80px; left: -100%; width: 100%; height: calc(100vh - 80px); background: #fff; flex-direction: column; padding: 40px 20px; gap: 20px; transition: 0.3s; z-index: 999; box-shadow: 0 10px 15px rgba(0,0,0,0.1); justify-content: flex-start; }
+    .nav-menu.active { left: 0; }
+    .nav-actions { width: 100%; flex-direction: column; gap: 10px; }
+    .nav-actions .btn { width: 100%; }
+
+    /* 2. Global Column Stacking for Grids, Flexboxes, and Split Layouts */
+    .hero, .features-grid, .companies-grid, .jobs-layout, .details-body-grid, .contact-grid, .login-wrapper, .footer-top { grid-template-columns: 1fr !important; flex-direction: column !important; height: auto !important; }
+    
+    /* 3. Layout Polish Overrides */
+    .hero-image, .login-left-panel { display: none; }
+    .footer-bottom, .footer-legal { flex-direction: column; text-align: center; gap: 15px; }
+    .info-cards-grid, .requirements-grid { grid-template-columns: 1fr; }
+    .details-banner { flex-direction: column; text-align: center; }
+    .banner-logo-wrapper { margin: 0 auto; }
+    .details-tags { justify-content: center; }
+}

@@ -1,0 +1,136 @@
+/* Contact Page Specific Redesign - Skateboard Illustration & Pill style */
+body.contact-page-body {
+    background: #a3c4d9; /* Soft blue-gray background matching screenshot */
+}
+
+.contact-page-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 160px); /* Centers card between navbar and footer */
+    padding: 60px 20px;
+}
+
+.contact-window-card {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    background: #ffffff;
+    max-width: 960px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-form-side {
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-form-side h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a1a24;
+    margin-bottom: 30px;
+}
+
+.contact-form-pill {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group-pill {
+    width: 100%;
+}
+
+.pill-input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    background: #ffffff;
+    border-radius: 12px; /* Rounded edges matching search box */
+    font-size: 1rem;
+    color: #1a1a24;
+    outline: none;
+    transition: 0.3s;
+}
+
+.pill-input:focus {
+    border-color: #4a7df0;
+    box-shadow: 0 0 8px rgba(74,125,240,0.3);
+}
+
+.pill-input::placeholder {
+    color: #8fa0b0;
+}
+
+.pill-textarea {
+    width: 100%;
+    padding: 15px 20px;
+    height: 120px;
+    border: 1px solid #ddd;
+    background: #ffffff;
+    border-radius: 12px; /* Rounded edges matching search box */
+    font-size: 1rem;
+    color: #1a1a24;
+    outline: none;
+    resize: none;
+    transition: 0.3s;
+}
+
+.pill-textarea:focus {
+    border-color: #4a7df0;
+    box-shadow: 0 0 8px rgba(74,125,240,0.3);
+}
+
+.pill-textarea::placeholder {
+    color: #8fa0b0;
+}
+
+.pill-btn {
+    background: #3b82f6; /* Matching corporate blue button color */
+    color: #ffffff;
+    padding: 15px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px; /* Rounded edges matching search box */
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.pill-btn:hover {
+    background: #2563eb;
+}
+
+.contact-image-side {
+    background: #eef4f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.contact-image-side img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .contact-window-card {
+        grid-template-columns: 1fr;
+    }
+    .contact-image-side {
+        order: -1; /* image on top for mobile */
+    }
+    .contact-form-side {
+        padding: 40px 30px;
+    }
+}
