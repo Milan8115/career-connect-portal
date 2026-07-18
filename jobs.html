@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Jobs - CareerConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/jobs.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Header Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"><span>Career Portal</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-actions"><a href="login.html" class="btn btn-secondary">Login</a><a href="jobs.html"
+                        class="btn btn-primary">Browse Jobs</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle Navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="nav-spacer"></div>
+
+    <!-- Jobs Search Banner -->
+    <section class="jobs-search-section">
+        <div class="container jobs-search-container">
+            <h1>Find Your Next Career Move</h1>
+            <div class="search-box-wrapper">
+                <input type="text" id="jobs-search-input" placeholder="Search by title, role, or hiring company...">
+                <button type="button" id="jobs-search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Directory Layout -->
+    <main class="container">
+        <div class="jobs-layout">
+
+            <!-- Filters Sidebar -->
+            <aside class="filters-sidebar">
+                <div class="filter-group">
+                    <h3>Category</h3>
+                    <label class="filter-option"><input type="checkbox" class="category-filter"
+                            value="Frontend"><span>Frontend</span></label>
+                    <label class="filter-option"><input type="checkbox" class="category-filter"
+                            value="Backend"><span>Backend</span></label>
+                    <label class="filter-option"><input type="checkbox" class="category-filter"
+                            value="UI/UX"><span>UI/UX</span></label>
+                    <label class="filter-option"><input type="checkbox" class="category-filter" value="ML"><span>Machine
+                            Learning</span></label>
+                    <label class="filter-option"><input type="checkbox" class="category-filter"
+                            value="Cyber Security"><span>Cyber Security</span></label>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Location</h3>
+                    <label class="filter-option"><input type="checkbox" class="location-filter"
+                            value="Remote"><span>Remote</span></label>
+                    <label class="filter-option"><input type="checkbox" class="location-filter"
+                            value="Kolkata"><span>Kolkata</span></label>
+                    <label class="filter-option"><input type="checkbox" class="location-filter"
+                            value="Bangalore"><span>Bangalore</span></label>
+                    <label class="filter-option"><input type="checkbox" class="location-filter"
+                            value="Delhi"><span>Delhi</span></label>
+                </div>
+            </aside>
+
+            <!-- Jobs Display Area -->
+            <section class="jobs-results">
+                <div class="jobs-count-summary">
+                    <p>Showing <span id="jobs-count-display">0 listings</span></p>
+                    <p>Sorted by: <span>Relevance</span></p>
+                </div>
+
+                <!-- Dynamic Job Cards Container -->
+                <div id="jobs-list-container" class="jobs-container"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo"><img src="images/logo.png"
+                        alt="Logo"><span>Career Portal</span></a>
+                <p>CareerConnect is a global job marketplace connecting elite talent with premier corporations. Find
+                    your dream workspace today.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">F</a><a href="#" class="social-icon">T</a>
+                    <a href="#" class="social-icon">L</a><a href="#" class="social-icon">I</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="jobs.html">Browse Jobs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Resume Builder</a></li>
+                    <li><a href="#">Career Coaching</a></li>
+                    <li><a href="#">Premium Tier</a></li>
+                    <li><a href="#">Salary Calculator</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive job notifications and career guides every week.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 CareerConnect. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/jobs.js"></script>
+</body>
+
+</html>
